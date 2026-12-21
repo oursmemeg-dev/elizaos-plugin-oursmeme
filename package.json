@@ -1,0 +1,39 @@
+{
+  "name": "@oursmeme/elizaos-plugin",
+  "version": "1.0.0",
+  "description": "Official ElizaOS plugin for OURS (ours.meme) on BNB Chain — 2-bps OI-balancing yield scanner, zero-wallet Live-Pyth paper perpetual trading, attribution promo share cards, non-custodial StrategyVaults, and $50 AI Co-Launch market crowdfunding.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs"
+    }
+  },
+  "files": [
+    "src/",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test ./test/*.test.mjs"
+  },
+  "keywords": [
+    "elizaos",
+    "eliza",
+    "plugin",
+    "ours",
+    "oursmeme",
+    "bnb-chain",
+    "perpetual-dex",
+    "pyth-network",
+    "ai-agent",
+    "strategy-vault",
+    "colaunch"
+  ],
+  "homepage": "https://ours.meme/agents",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
